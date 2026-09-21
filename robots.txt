@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qnmbq.cn/sitemap.xml
